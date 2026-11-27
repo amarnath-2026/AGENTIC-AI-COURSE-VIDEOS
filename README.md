@@ -8,10 +8,15 @@ All videos are hosted on Microsoft OneDrive.
 
 📚 Course Video Library
 1. Prompt Engineering
-[▶ Watch Video](https://vignanuniversityorg-my.sharepoint.com/personal/hod_aiml_vignan_ac_in/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fhod%5Faiml%5Fvignan%5Fac%5Fin%2FDocuments%2FAI%20ADoption%5FFaculty%20Training%2FAgentic%5FAI%5FTools%2FV%2EAMARNATH&viewid=8333859a%2D3146%2D4986%2D8d0f%2D25d00756680b&ga=1)
+[▶ Watch Video](https://vignanuniversityorg-my.sharepoint.com/:v:/g/personal/hod_aiml_vignan_ac_in/IQC5GHNrg6_1Ro672YV3x7WhAZExMNtUh95L91r5pxS1UN0?e=qkgBd8)
+[▶ Watch Video](https://vignanuniversityorg-my.sharepoint.com/:v:/g/personal/hod_aiml_vignan_ac_in/IQAnqBKJCYoHToHJ-X5BzNDNATJnx2ebEUVOBILd1sZwo8s?e=P9aPgf)
+[▶ Watch Video](https://vignanuniversityorg-my.sharepoint.com/:v:/g/personal/hod_aiml_vignan_ac_in/IQBhMC19JsBeSY5LxSjK7Js2AcSxg155mvRbYpCsmAiO0-o?e=cXXx6i)
+[▶ Watch Video](https://vignanuniversityorg-my.sharepoint.com/:v:/g/personal/hod_aiml_vignan_ac_in/IQD2yW2uLDftSqEDqNNxIhmHATTqv8mWxiLTByit1aPzzk0?e=yZUK6P)
+[▶ Watch Video](https://vignanuniversityorg-my.sharepoint.com/:v:/g/personal/hod_aiml_vignan_ac_in/IQDzPsjO4STER5KGYh4_MM9yAdHDO0nKLr79bI4qeTp-7Pw?e=IV53S9)
+[▶ Watch Video](https://vignanuniversityorg-my.sharepoint.com/:v:/g/personal/hod_aiml_vignan_ac_in/IQCrYApx4y9nSatwpLvZZL82AWtFznBae6j54NU5AmQOFvI?e=0WtHYt)
 
 2.AI EMAIL TOOLS
-[▶ Watch Video](https://vignanuniversityorg-my.sharepoint.com/personal/hod_aiml_vignan_ac_in/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fhod%5Faiml%5Fvignan%5Fac%5Fin%2FDocuments%2FAI%20ADoption%5FFaculty%20Training%2FAgentic%5FAI%5FTools%2FM%2E%20SRAVIKA&viewid=8333859a%2D3146%2D4986%2D8d0f%2D25d00756680b&ga=1)
+[▶ Watch Video](https://vignanuniversityorg-my.sharepoint.com/:v:/g/personal/hod_aiml_vignan_ac_in/IQCMjOVCUPITQpaLIvGZKl4kASaCb3KFziARrUOvTl1MllE?e=el9phq)
 
 3.IMAGE DESIGNING TOOLS
 [▶ Watch Video](https://vignanuniversityorg-my.sharepoint.com/personal/hod_aiml_vignan_ac_in/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fhod%5Faiml%5Fvignan%5Fac%5Fin%2FDocuments%2FAI%20ADoption%5FFaculty%20Training%2FAgentic%5FAI%5FTools%2Fsupraja&viewid=8333859a%2D3146%2D4986%2D8d0f%2D25d00756680b&ga=1)
